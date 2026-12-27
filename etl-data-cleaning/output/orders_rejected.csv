@@ -1,0 +1,5 @@
+order_id,customer_name,email,country,order_date,quantity,unit_price,status,rejection_reason
+1006,Sofia Ruiz,sofia.ruiz@example,Spain,2026-01-08,2,9.99,paid,invalid_email
+1007,Pablo Díaz,pablo.diaz@example.com,Spain,,1,12.0,paid,invalid_date
+1008,Elena Vidal,elena.vidal@example.com,France,2026-01-09,-1,22.0,paid,invalid_quantity
+1014,Hugo Blanc,hugo.blanc@example.com,France,2026-01-14,2,,paid,invalid_price

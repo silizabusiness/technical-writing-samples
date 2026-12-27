@@ -1,0 +1,10 @@
+order_id,customer_name,email,country,order_date,quantity,unit_price,line_total,status
+1001,Ana Garcia,ana.garcia@example.com,Spain,2026-01-05,2,19.90,39.80,paid
+1002,Luis Martin,luis.martin@example.com,Spain,2026-01-05,1,1250.00,1250.00,paid
+1003,Marta López,marta.lopez@example.com,Spain,2026-01-06,3,15.00,45.00,paid
+1004,John Smith,john.smith@example.com,United Kingdom,2026-01-07,1,42.50,42.50,refunded
+1009,Marc Petit,marc.petit@example.com,France,2026-01-10,4,18.75,75.00,paid
+1010,Nora Costa,nora.costa@example.com,Portugal,2026-01-11,2,11.40,22.80,cancelled
+1012,Iker Alonso,iker.alonso@example.com,Spain,2026-01-12,5,7.25,36.25,paid
+1013,Clara Serra,clara.serra@example.com,Portugal,2026-01-13,1,30.00,30.00,paid
+1015,Laia Ferrer,laia.ferrer@example.com,Spain,2026-01-15,3,8.10,24.30,paid

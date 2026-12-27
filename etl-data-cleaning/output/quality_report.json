@@ -1,0 +1,14 @@
+{
+  "raw_rows": 15,
+  "accepted_rows": 9,
+  "rejected_rows": 4,
+  "duplicate_order_ids_removed": 0,
+  "duplicate_business_rows_removed": 2,
+  "rejection_reasons": {
+    "invalid_email": 1,
+    "invalid_date": 1,
+    "invalid_quantity": 1,
+    "invalid_price": 1
+  },
+  "accepted_revenue": 1565.65
+}
